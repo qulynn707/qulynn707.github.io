@@ -16,7 +16,7 @@ My research lies at the intersection of **Human-centred urban analytics and Comp
 
 (2) Developing transferable and interpretable analytical workflows that translate fine-grained urban evidence into spatial diagnosis, planning evaluation, and decision support.
 
-My current work focuses on active school travel and child-friendly cities, as well as human-centred evaluation of station–city integration in Chinese high-speed rail station areas. Methodologically, I integrate multi-source geospatial and location-based data, street-view imagery and deep learning, spatial and network analysis, interpretable machine learning, LLM-assisted evidence and user-generated content analysis, and wearable biosensing.
+My current work focuses on active school travel and child-friendly cities, as well as human-centred evaluation of station–city integration in Chinese high-speed rail station areas. Methodologically, I use multimodal urban analytics that integrate multi-source geospatial and location-based data, street-view imagery and deep learning, spatial and network analysis, LLM-assisted text analysis and UGC analysis, and wearable biosensing to connect city-scale measurement with human-scale experience.
 
 If you are interested in my research, please feel free to contact me at [2430089@tongji.edu.cn](mailto:2430089@tongji.edu.cn).
 
