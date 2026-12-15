@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+  <title>The station and the city as one urban system</title>
+  <desc>A conceptual station district pairs a rail spine with a connected urban fabric. Layered paths and a node–place diagram illustrate a human-centred approach to station–city integration without depicting measured results.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#d8ad93" stroke-opacity=".045"/></pattern>
+    <pattern id="rail" width="14" height="12" patternUnits="userSpaceOnUse"><path d="M0 6H14" stroke="#b48a70" stroke-opacity=".75" stroke-width="2"/></pattern>
+    <linearGradient id="spine" x1="-450" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#d8ad93" stop-opacity="0"/><stop offset=".48" stop-color="#d8ad93" stop-opacity=".8"/><stop offset="1" stop-color="#d8ad93" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#d8ad93" stop-opacity=".13"/><stop offset="1" stop-color="#d8ad93" stop-opacity="0"/></radialGradient>
+    <g id="block"><rect width="90" height="65" rx="2" fill="#2b2a26" stroke="#a0836e" stroke-opacity=".38"/><path d="M12 11H38V52H12ZM48 11H78V29H48ZM48 38H78V52H48Z" fill="#756353" fill-opacity=".26" stroke="#d8ad93" stroke-opacity=".15"/></g>
+    <g id="small-block"><rect width="59" height="65" rx="2" fill="#292a25" stroke="#a0836e" stroke-opacity=".38"/><path d="M12 11H47V29H12ZM12 38H47V52H12Z" fill="#756353" fill-opacity=".26" stroke="#d8ad93" stroke-opacity=".15"/></g>
+    <g id="tree"><circle r="5" fill="#46513d" stroke="#95a17a" stroke-opacity=".4"/></g>
+  </defs>
+  <rect width="1200" height="760" fill="#19201e"/>
+  <rect width="1200" height="760" fill="url(#grid)"/>
+  <ellipse cx="574" cy="389" rx="525" ry="360" fill="url(#glow)"/>
+  <g font-family="Arial, sans-serif" font-size="10" letter-spacing="2.1" fill="#bca28f"><text x="65" y="66">CONNECTED PLACES / INTEGRATED CITIES</text><text x="65" y="707" fill="#8d7d6c">CONCEPTUAL ILLUSTRATION</text></g>
+  <path d="M65 84H1135M65 676H1135" stroke="#aa8b72" stroke-opacity=".22"/>
+  <g transform="translate(569 391) rotate(-25)">
+    <g stroke="#bd9a7e" stroke-opacity=".13"><ellipse rx="164" ry="151"/><ellipse rx="263" ry="235"/><ellipse rx="362" ry="319" stroke-dasharray="3 7"/></g>
+    <g opacity=".86">
+      <use href="#block" x="-449" y="-260"/><use href="#block" x="-324" y="-260"/><use href="#block" x="-199" y="-260"/><use href="#block" x="-74" y="-260"/><use href="#block" x="51" y="-260"/><use href="#block" x="176" y="-260"/><use href="#block" x="301" y="-260"/>
+      <use href="#block" x="-449" y="-165"/><use href="#block" x="-324" y="-165"/><use href="#small-block" x="-199" y="-165"/><use href="#small-block" x="141" y="-165"/><use href="#block" x="235" y="-165"/><use href="#block" x="360" y="-165"/>
+      <use href="#block" x="-449" y="100"/><use href="#block" x="-324" y="100"/><use href="#small-block" x="-199" y="100"/><use href="#small-block" x="141" y="100"/><use href="#block" x="235" y="100"/><use href="#block" x="360" y="100"/>
+      <use href="#block" x="-449" y="195"/><use href="#block" x="-324" y="195"/><use href="#block" x="-199" y="195"/><use href="#block" x="-74" y="195"/><use href="#block" x="51" y="195"/><use href="#block" x="176" y="195"/><use href="#block" x="301" y="195"/>
+    </g>
+    <g stroke="#9f846f" stroke-opacity=".29"><path d="M-468-181H448M-468-86H448M-468 86H448M-468 181H448M-342-273V273M-217-273V273M-124-273V-91M124-273V-91M217-273V273M342-273V273M-124 91V273M124 91V273"/><path d="M-468-175H448M-468-80H448M-468 80H448M-468 175H448"/></g>
+    <path d="M-490-20H490V20H-490Z" fill="#282b25"/>
+    <path d="M-490-11H490V11H-490Z" fill="url(#rail)"/>
+    <path d="M-490-8H490M-490 8H490" stroke="url(#spine)" stroke-width="2"/>
+    <g>
+      <rect x="-125" y="-75" width="250" height="150" rx="4" fill="#33342b" stroke="#d8ad93" stroke-opacity=".8"/>
+      <path d="M-108-57H108V57H-108Z" fill="#9b7b5f" fill-opacity=".25" stroke="#d8ad93" stroke-opacity=".5"/>
+      <path d="M-90-57V57M-72-57V57M-54-57V57M-36-57V57M-18-57V57M0-57V57M18-57V57M36-57V57M54-57V57M72-57V57M90-57V57" stroke="#d8ad93" stroke-opacity=".55"/>
+      <path d="M-108-25H108M-108 25H108" stroke="#d8ad93" stroke-opacity=".45"/>
+      <path d="M-115-8H115V8H-115Z" fill="#252c24" stroke="#d8ad93" stroke-opacity=".7"/>
+      <path d="M-94 0H94" stroke="#e1c6af" stroke-width="2"/>
+      <rect x="-51" y="-81" width="102" height="6" fill="#d8ad93"/><rect x="-51" y="75" width="102" height="6" fill="#d8ad93"/>
+    </g>
+    <path d="M-124-165H124V-96H-124Z" fill="#3c3b2d" stroke="#c7ad88" stroke-opacity=".35"/>
+    <path d="M-124 96H124V165H-124Z" fill="#3c3b2d" stroke="#c7ad88" stroke-opacity=".35"/>
+    <path d="M-102-148H102M-102-129H102M-102-110H102M-102 110H102M-102 129H102M-102 148H102" stroke="#d8ad93" stroke-opacity=".18"/>
+    <g><use href="#tree" x="-112" y="-154"/><use href="#tree" x="-112" y="-131"/><use href="#tree" x="-112" y="-108"/><use href="#tree" x="112" y="-154"/><use href="#tree" x="112" y="-131"/><use href="#tree" x="112" y="-108"/><use href="#tree" x="-112" y="154"/><use href="#tree" x="-112" y="131"/><use href="#tree" x="-112" y="108"/><use href="#tree" x="112" y="154"/><use href="#tree" x="112" y="131"/><use href="#tree" x="112" y="108"/></g>
+    <g stroke="#d8ad93" stroke-opacity=".7" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"><path d="M0-81V-181H279V-228M0 81V181H-279V228M-125 0H-217V-133M125 0H217V133"/></g>
+    <g fill="#d8ad93" stroke="#19201e" stroke-width="3"><circle cx="279" cy="-228" r="6"/><circle cx="-279" cy="228" r="6"/><circle cx="-217" cy="-133" r="6"/><circle cx="217" cy="133" r="6"/></g>
+  </g>
+  <path d="M598 321 715 193H797" stroke="#d8ad93" stroke-opacity=".5"/>
+  <circle cx="598" cy="321" r="3" fill="#d8ad93"/>
+  <text x="809" y="197" fill="#d8ad93" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">STATION / URBAN INTERFACE</text>
+  <g transform="translate(925 490)">
+    <rect x="-40" y="-40" width="210" height="165" rx="3" fill="#1d2520" stroke="#ae8d72" stroke-opacity=".4"/>
+    <path d="M65-6V86M19 64 111 17M19 17 111 64" stroke="#d8ad93" stroke-opacity=".22"/>
+    <circle cx="65" cy="40" r="46" stroke="#d8ad93" stroke-opacity=".26"/>
+    <path d="M65-6 111 64H19Z" fill="#d8ad93" fill-opacity=".05" stroke="#d8ad93" stroke-opacity=".7"/>
+    <g fill="#d8ad93"><circle cx="65" cy="-6" r="4"/><circle cx="111" cy="64" r="4"/><circle cx="19" cy="64" r="4"/><circle cx="65" cy="40" r="3"/></g>
+    <g font-family="Arial, sans-serif" font-size="8" letter-spacing="1.2" fill="#bda38b"><text x="47" y="-18">NODE</text><text x="-21" y="84">PLACE</text><text x="102" y="84">PEOPLE</text><text x="-20" y="108" fill="#8d7d6c">A CONNECTED URBAN SYSTEM</text></g>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="9" letter-spacing="1.3" fill="#bca28f"><path d="M939 704H977" stroke="#d8ad93" stroke-width="2"/><text x="990" y="707">RAIL + URBAN FABRIC</text></g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Places and platforms</title>
+  <desc id="desc">Conceptual city map with connected commercial places and a floating platform network. An original illustration, not research results.</desc>
+  <defs>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#93b7d0" stroke-opacity=".055" stroke-width="1"/></pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V8" stroke="#93b7d0" stroke-opacity=".14" stroke-width="2"/></pattern>
+    <radialGradient id="ambient"><stop stop-color="#32516a" stop-opacity=".35"/><stop offset="1" stop-color="#18201f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="hubGlow"><stop stop-color="#93b7d0" stop-opacity=".12"/><stop offset="1" stop-color="#93b7d0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="network" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#93b7d0" stop-opacity=".12"/><stop offset=".5" stop-color="#93b7d0" stop-opacity=".8"/><stop offset="1" stop-color="#b5d3e3" stop-opacity=".72"/></linearGradient>
+    <g id="place"><circle r="18" fill="#18201f" stroke="#93b7d0" stroke-opacity=".5"/><circle r="6" fill="#93b7d0"/><path d="M-25 0H-21M21 0H25M0-25V-21M0 21V25" stroke="#93b7d0" stroke-opacity=".45"/></g>
+    <g id="minor"><circle r="4" fill="#93b7d0" fill-opacity=".65"/><circle r="10" fill="none" stroke="#93b7d0" stroke-opacity=".2"/></g>
+  </defs>
+  <path fill="#18201f" d="M0 0H1200V760H0z"/>
+  <path fill="url(#grid)" d="M0 0H1200V760H0z"/>
+  <ellipse cx="714" cy="323" rx="480" ry="365" fill="url(#ambient)"/>
+  <g fill="none" stroke="#93b7d0" stroke-opacity=".2" stroke-width="1">
+    <path d="M54 104V54H104M1096 54H1146V104M1146 656V706H1096M104 706H54V656"/>
+    <path d="M76 54H90M54 76V90M1110 54H1124M1146 76V90M54 670V684M76 706H90M1110 706H1124M1146 670V684" stroke-opacity=".5"/>
+  </g>
+  <!-- The map is a schematic urban fabric; no geographic or empirical data. -->
+  <g transform="translate(90 90)">
+    <path d="M-20 484C92 417 121 450 204 384S322 326 375 261S486 240 532 180S653 136 726 101S876 78 1034 24" fill="none" stroke="#93b7d0" stroke-opacity=".045" stroke-width="48"/>
+    <path d="M-20 484C92 417 121 450 204 384S322 326 375 261S486 240 532 180S653 136 726 101S876 78 1034 24" fill="none" stroke="#93b7d0" stroke-opacity=".2" stroke-width="1"/>
+    <g fill="#93b7d0" fill-opacity=".035" stroke="#93b7d0" stroke-opacity=".2" stroke-width="1">
+      <path d="M93 207 162 180 184 233 115 260Z M112 274 186 246 207 298 133 327Z M134 342 211 312 236 372 158 401Z"/>
+      <path d="M178 174 242 148 266 204 201 229Z M203 244 270 219 293 272 225 299Z M228 315 296 288 316 336 252 362Z"/>
+      <path d="M259 141 328 114 352 171 283 199Z M286 214 357 187 377 236 307 265Z"/>
+      <path d="M80 428 148 406 169 458 101 485Z M171 416 239 390 260 442 192 467Z M199 483 265 459 290 517 221 543Z"/>
+      <path d="M317 356 384 330 407 386 340 412Z M343 429 409 403 431 458 365 484Z M373 500 440 475 461 527 395 553Z"/>
+      <path d="M398 320 464 294 487 352 422 377Z M426 392 490 367 512 421 448 447Z M453 461 519 436 542 491 475 517Z"/>
+      <path d="M482 289 550 263 573 317 505 344Z M510 360 578 333 600 388 533 415Z M539 429 606 403 628 458 560 486Z"/>
+      <path d="M571 255 634 231 657 286 593 310Z M597 325 663 300 686 354 618 380Z M625 395 693 369 715 421 647 449Z"/>
+      <path d="M660 223 726 197 747 253 682 278Z M687 292 754 267 777 320 710 346Z M714 362 782 336 804 389 736 415Z"/>
+      <path d="M750 188 818 163 841 219 772 246Z M776 260 845 234 867 287 799 313Z M806 330 872 304 893 358 827 384Z"/>
+      <path d="M835 157 903 132 925 184 858 211Z M861 227 930 201 951 256 884 282Z M890 296 955 272 978 327 911 352Z"/>
+      <path d="M349 106 414 80 438 138 373 163Z M437 73 501 48 524 105 460 131Z M463 147 530 121 551 172 486 199Z"/>
+    </g>
+    <g fill="url(#hatch)" stroke="#93b7d0" stroke-opacity=".32">
+      <path d="M224 315 291 289 311 338 245 364Z M346 429 409 404 430 456 367 481Z M512 361 576 335 597 387 534 412Z M777 262 843 237 864 287 799 312Z"/>
+    </g>
+    <g stroke="#93b7d0" stroke-opacity=".12" fill="none">
+      <path d="M95 513 979 177M68 396 926 72M151 569 1001 244M176 111 367 592M410 37 606 528M662 67 826 465M898 71 1035 408"/>
+      <path d="M63 389 86 447 61 457M365 595 396 582M1006 240 1031 230" stroke-opacity=".36"/>
+    </g>
+    <!-- A few footprint details create scale without treating the schematic as a real map. -->
+    <g fill="none" stroke="#93b7d0" stroke-opacity=".16">
+      <path d="M122 221 151 209 163 234 133 246Z M149 289 176 278 186 302 158 313Z M215 186 240 176 250 198 225 208Z M284 166 312 154 322 177 293 189Z M374 137 402 126 412 149 383 160Z"/>
+      <path d="M445 326 464 318 476 345 457 353Z M458 397 483 387 494 410 469 421Z M565 449 592 438 602 461 575 472Z M688 246 715 235 727 260 699 272Z M723 310 746 300 756 322 733 332Z M848 346 870 337 881 360 858 369Z M887 163 911 154 920 176 897 185Z"/>
+    </g>
+  </g>
+  <!-- Platform relationships hover above the spatial street fabric. -->
+  <g fill="none" stroke="url(#network)" stroke-width="1.6">
+    <path d="M317 425C338 195 556 143 776 267"/>
+    <path d="M489 551C480 301 627 204 776 267"/>
+    <path d="M650 459C622 342 669 250 776 267"/>
+    <path d="M855 386C898 319 869 273 776 267"/>
+    <path d="M962 269C945 180 832 177 776 267"/>
+    <path d="M433 235C570 146 703 175 776 267"/>
+  </g>
+  <g fill="none" stroke="#93b7d0" stroke-opacity=".25" stroke-dasharray="3 7">
+    <path d="M317 425Q390 542 489 551T650 459Q759 505 855 386T962 269M317 425Q349 304 433 235"/>
+    <path d="M433 235Q521 333 650 459M489 551Q671 582 855 386"/>
+  </g>
+  <circle cx="776" cy="267" r="154" fill="url(#hubGlow)"/>
+  <g transform="translate(776 267)">
+    <circle r="84" fill="none" stroke="#93b7d0" stroke-opacity=".12"/>
+    <circle r="64" fill="none" stroke="#93b7d0" stroke-opacity=".15" stroke-dasharray="2 8"/>
+    <circle r="42" fill="#24343c" stroke="#93b7d0" stroke-opacity=".7"/>
+    <path d="M0-24 21-12V12L0 24-21 12V-12Z" fill="#93b7d0" fill-opacity=".12" stroke="#b9d1e0" stroke-width="1.2"/>
+    <path d="M-21-12 0 0 21-12M0 0V24M0-24V0" fill="none" stroke="#b9d1e0" stroke-opacity=".65"/>
+    <circle r="4" fill="#c9deea"/>
+    <path d="M-92 0H-85M85 0H92M0-92V-85M0 85V92" stroke="#93b7d0" stroke-opacity=".55"/>
+  </g>
+  <g><use href="#place" x="317" y="425"/><use href="#place" x="489" y="551"/><use href="#place" x="650" y="459"/><use href="#place" x="855" y="386"/><use href="#place" x="962" y="269"/><use href="#place" x="433" y="235"/></g>
+  <g><use href="#minor" x="215" y="513"/><use href="#minor" x="405" y="367"/><use href="#minor" x="565" y="337"/><use href="#minor" x="720" y="528"/><use href="#minor" x="906" y="493"/><use href="#minor" x="565" y="181"/></g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2" fill="#93b7d0">
+    <text x="89" y="102" fill-opacity=".64">PLACES / CONNECTIONS / PLATFORMS</text>
+    <path d="M831 204 873 164H1000" fill="none" stroke="#93b7d0" stroke-opacity=".4"/>
+    <text x="884" y="153" fill-opacity=".7">PLATFORM LAYER</text>
+    <path d="M315 455V574H212" fill="none" stroke="#93b7d0" stroke-opacity=".3"/>
+    <text x="113" y="595" fill-opacity=".7">URBAN PLACES</text>
+    <text x="89" y="665" font-size="9" letter-spacing="2.1" fill-opacity=".48">CONCEPTUAL ILLUSTRATION</text>
+  </g>
+  <g transform="translate(913 651)" fill="none" stroke="#93b7d0" stroke-opacity=".55"><path d="M0 0H75"/><circle r="3" fill="#93b7d0" cx="0"/><circle r="3" fill="#93b7d0" cx="75"/><path d="M99 0H143" stroke-dasharray="2 6"/></g>
+</svg>
