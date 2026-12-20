@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+  <title>Streets through a child's perspective</title>
+  <desc>A conceptual city map links neighborhood streets to a school. Walking routes and an abstract biosensing trace connect urban data with human experience. No empirical results are represented.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#b9d4b0" stroke-opacity=".045"/></pattern>
+    <pattern id="park" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 14 14 0" stroke="#b9d4b0" stroke-opacity=".12" stroke-width="1"/></pattern>
+    <radialGradient id="light"><stop stop-color="#b9d4b0" stop-opacity=".11"/><stop offset="1" stop-color="#b9d4b0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="route" x1="165" y1="580" x2="658" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#b9d4b0" stop-opacity=".35"/><stop offset="1" stop-color="#d6e4c7"/></linearGradient>
+    <g id="block"><rect width="110" height="76" rx="3" fill="#25302b" stroke="#53654f" stroke-opacity=".55"/><path d="M14 14H46V33H14ZM57 14H95V33H57ZM14 44H37V62H14ZM49 44H95V62H49Z" fill="#31402f" fill-opacity=".68" stroke="#78906d" stroke-opacity=".23"/></g>
+    <g id="tree"><circle r="8" fill="#344b35" stroke="#73916a" stroke-opacity=".6"/><path d="M-3 1H3M0-3V4" stroke="#b9d4b0" stroke-opacity=".4"/></g>
+    <g id="person"><circle cy="-7" r="3" fill="#d6e4c7"/><path d="M0-2V8M-5 3 0 0 5 3M-4 15 0 8 4 15" stroke="#d6e4c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </defs>
+  <rect width="1200" height="760" fill="#18201f"/>
+  <rect width="1200" height="760" fill="url(#grid)"/>
+  <ellipse cx="633" cy="355" rx="520" ry="420" fill="url(#light)"/>
+  <g font-family="Arial, sans-serif" font-size="10" letter-spacing="2.1" fill="#a1b29c"><text x="65" y="66">HUMAN-SCALE URBAN EVIDENCE</text><text x="65" y="707" fill="#72836f">CONCEPTUAL ILLUSTRATION</text></g>
+  <path d="M65 84H1135M65 676H1135" stroke="#7c9476" stroke-opacity=".22"/>
+  <g opacity=".8" transform="translate(117 117)">
+    <use href="#block" x="0" y="0"/><use href="#block" x="144" y="0"/><use href="#block" x="288" y="0"/><use href="#block" x="432" y="0"/>
+    <use href="#block" x="0" y="114"/><use href="#block" x="144" y="114"/><use href="#block" x="288" y="114"/>
+    <use href="#block" x="0" y="228"/><use href="#block" x="144" y="228"/>
+    <use href="#block" x="0" y="342"/><use href="#block" x="144" y="342"/>
+    <use href="#block" x="0" y="456"/><use href="#block" x="144" y="456"/><use href="#block" x="288" y="456"/><use href="#block" x="432" y="456"/>
+    <use href="#block" x="720" y="228"/><use href="#block" x="864" y="228"/><use href="#block" x="720" y="342"/><use href="#block" x="864" y="342"/><use href="#block" x="720" y="456"/><use href="#block" x="864" y="456"/>
+  </g>
+  <g stroke="#6f8268" stroke-opacity=".24" stroke-width="1"><path d="M99 211H748M99 325H1104M99 439H1104M99 553H1104M243 100V658M387 100V658M531 100V658M819 278V658M963 278V658M1107 278V658"/><path d="M76 221H742M76 335H1103M76 449H1103M76 563H1103M253 100V658M397 100V658M541 100V658M829 278V658M973 278V658M1117 278V658"/></g>
+  <path d="M691 100V641M685 100V641" stroke="#93aa89" stroke-opacity=".2"/>
+  <g>
+    <path d="M565 352H792V533H565Z" fill="#293a2b" stroke="#607959" stroke-opacity=".7"/>
+    <path d="M565 352H792V533H565Z" fill="url(#park)"/>
+    <path d="M580 518 660 441 777 370" stroke="#b9d4b0" stroke-opacity=".26" stroke-width="8"/>
+    <path d="M580 518 660 441 777 370" stroke="#b9d4b0" stroke-opacity=".33" stroke-width="1" stroke-dasharray="3 5"/>
+    <g><use href="#tree" x="589" y="378"/><use href="#tree" x="617" y="383"/><use href="#tree" x="588" y="409"/><use href="#tree" x="613" y="467"/><use href="#tree" x="744" y="420"/><use href="#tree" x="767" y="438"/><use href="#tree" x="735" y="491"/><use href="#tree" x="767" y="506"/><use href="#tree" x="706" y="494"/></g>
+    <text x="581" y="343" fill="#8ca381" font-family="Arial, sans-serif" font-size="9" letter-spacing="1.6">NEIGHBORHOOD GREEN</text>
+  </g>
+  <g>
+    <path d="M565 231H792V307H565Z" fill="#3d513a" stroke="#b9d4b0" stroke-opacity=".72"/>
+    <rect x="580" y="243" width="54" height="50" fill="#68815b" stroke="#b9d4b0" stroke-opacity=".5"/>
+    <path d="M592 253H622M592 265H622M592 277H622" stroke="#b9d4b0" stroke-opacity=".65"/>
+    <path d="M650 243H778V293H650Z" fill="#263b2d" stroke="#8aa57d" stroke-opacity=".6"/>
+    <path d="M654 247H774V289H654ZM714 247V289" stroke="#b9d4b0" stroke-opacity=".55"/>
+    <circle cx="714" cy="268" r="10" stroke="#b9d4b0" stroke-opacity=".55"/>
+    <text x="581" y="221" fill="#c9ddbd" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">SCHOOL</text>
+  </g>
+  <g stroke="#b9d4b0" stroke-opacity=".13"><circle cx="641" cy="330" r="70"/><circle cx="641" cy="330" r="135"/><circle cx="641" cy="330" r="201" stroke-dasharray="3 7"/></g>
+  <path d="M156 612H248V444H392V330H641V294" stroke="#18201f" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M156 612H248V444H392V330H641V294" stroke="url(#route)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M969 612H824V558H680V330" stroke="#b9d4b0" stroke-opacity=".57" stroke-width="3" stroke-dasharray="4 8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#cbdcbe" stroke="#18201f" stroke-width="3"><circle cx="248" cy="444" r="7"/><circle cx="392" cy="330" r="7"/><circle cx="641" cy="330" r="9"/><circle cx="156" cy="612" r="6"/><circle cx="969" cy="612" r="6"/></g>
+  <g stroke="#a9bf9e" stroke-opacity=".6"><path d="M419 322V338M425 322V338M431 322V338M437 322V338M443 322V338M449 322V338M455 322V338M461 322V338"/></g>
+  <use href="#person" x="345" y="422"/><use href="#person" x="357" y="426" transform="translate(357 426) scale(.76) translate(-357 -426)"/>
+  <g transform="translate(827 117)">
+    <rect width="280" height="157" rx="3" fill="#1c2722" stroke="#73896b" stroke-opacity=".5"/>
+    <text x="17" y="25" font-family="Arial, sans-serif" font-size="9" letter-spacing="1.7" fill="#b9d4b0">EXPERIENCE / BIOSENSING</text>
+    <path d="M17 43H263M17 119H263" stroke="#73896b" stroke-opacity=".24"/>
+    <path d="M17 82H51L57 77 65 90 73 62 82 102 91 79 100 83H127L136 71 145 91 152 53 162 109 171 79 183 82H204L211 76 219 92 228 65 236 99 244 82H263" stroke="#b9d4b0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="17" y="141" font-family="Arial, sans-serif" font-size="8" letter-spacing="1.3" fill="#7c9275">CONNECTING STREETS AND EXPERIENCE</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="9" letter-spacing="1.2" fill="#91a88a"><path d="M898 706H934" stroke="#b9d4b0" stroke-width="2"/><text x="946" y="709">WALKING NETWORK</text></g>
+  <path d="M1133 135V112L1127 123M1133 112 1139 123" stroke="#9db593" stroke-opacity=".6"/>
+</svg>
